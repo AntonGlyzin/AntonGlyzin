@@ -235,3 +235,4 @@
 *   **Email:** [tosha.glyzin@mail.ru](mailto:tosha.glyzin@mail.ru)
 *   **Telegram:** [@tosha_glyzin](https://t.me/tosha_glyzin)
 *   **VK:** [Вконтакте](https://vk.com/tosha.glyzin)
+*   **Habr:** [Хабр](https://habr.com/ru/users/Antony_Glyzin/)
