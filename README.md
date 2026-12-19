@@ -4,7 +4,7 @@
 
 Разрабатываю серверные Python-сервисы и интеграции с оборудованием, оптимизирую тяжёлые SQL-запросы и разбираю production-инциденты. С февраля 2023 года работаю с корпоративной системой безопасности ESM (СКУД, видеоаналитика, инциденты, пропуска).
 
-В open-source самостоятельно проектирую инфраструктурные библиотеки: SQL-билдер без ORM **CORMless**, отказоустойчивую ZeroMQ-шину **Mail Pigeon** и микрофреймворк для обучения AI-агентов **Neuro Evolution**.
+В open-source самостоятельно проектирую инфраструктурные библиотеки: SQL-билдер без ORM **CORMless**, отказоустойчивую ZeroMQ-шину **Mail Pigeon** и микрофреймворк для обучения AI-агентов **Neuro Evolution**. Также развиваю практический курс **AI Engineering** о локальных LLM, RAG и агентах.
 
 ---
 
@@ -16,6 +16,7 @@
 - **Инфраструктура:** Docker / Docker Compose, Linux, Git, GitLab CI, Apache, Nginx
 - **Качество:** pytest / unittest, code review, регрессионные тесты
 - **Дополнительно:** JavaScript, Vue.js, Django Channels, Wagtail CMS, C++/Qt, PyTorch, Gymnasium
+- **AI/LLM:** локальный инференс (llama.cpp, Vulkan), LangChain, FAISS, BM25, sentence-transformers, FastAPI, Docker
 - **ИИ в разработке:** OpenCode, агентные пайплайны, декомпозиция задач, тесты и ревью изменений
 
 ---
@@ -61,6 +62,20 @@
 
 [Документация](https://antonglyzin.github.io/neuro_evolution/) · [Репозиторий](https://github.com/AntonGlyzin/neuro_evolution) · [Релизы](https://github.com/AntonGlyzin/neuro_evolution/releases)
 
+### AI Engineering — практический курс по локальным LLM
+
+Курс и набор запускаемых примеров: от локального инференса LLM до агентного RAG-сервиса. Модель работает на видеокарте через llama.cpp/Vulkan, без облака и API-ключей.
+
+- урок 00 по подготовке окружения: установка, запуск `llama-server`, `check_env.py`;
+- базовый и продвинутый RAG: чанкинг, эмбеддинги, FAISS, гибридный поиск BM25 + вектор, реранкинг и оценка качества;
+- управление параметрами LLM и логированием; агенты с function calling и ReAct-циклом;
+- деплой на FastAPI и в Docker с метриками; оптимизация: квантование, LoRA/QLoRA, A/B-сравнение;
+- финальный проект: агентный RAG-сервис с ответами по документам.
+
+**Стек:** `Python 3.10+`, `llama.cpp (Vulkan)`, `Qwen2.5-3B`, `LangChain`, `FAISS`, `BM25`, `sentence-transformers`, `FastAPI`, `Docker`.
+
+[Репозиторий](https://github.com/AntonGlyzin/ai-engineering) · [Программа и быстрый старт](https://github.com/AntonGlyzin/ai-engineering#-быстрый-старт)
+
 ---
 
 ## Другие проекты
@@ -71,8 +86,6 @@
 | [FastShop](https://github.com/AntonGlyzin/back_fastshop) | Экспериментальный гибрид FastAPI (API для покупателей) и Django Admin (управление) в одном приложении. | FastAPI, Django, PostgreSQL, SQLAlchemy, Docker |
 | [Sportsite](https://github.com/AntonGlyzin/wagtail-sportsite) | Лендинг с блогом на Wagtail CMS: StreamField, мультиязычность, комментарии, Firebase Storage. | Django, Wagtail CMS, PostgreSQL, Docker |
 | [MyShopBot](https://github.com/AntonGlyzin/myshopbot) | Магазин в Telegram: каталог, корзина, оформление заказов; управление диалогом через FSM. | Python, pyTelegramBotAPI, SQLAlchemy, Alembic, SQLite |
-
-**Учебные проекты:** [AI Engineering](https://github.com/AntonGlyzin/ai-engineering) — RAG (LangChain, FAISS, Qdrant), агентные системы, FastAPI, Docker, vLLM.
 
 ---
 
