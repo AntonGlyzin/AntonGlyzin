@@ -76,6 +76,21 @@
 
 [Репозиторий](https://github.com/AntonGlyzin/ai-engineering) · [Программа и быстрый старт](https://github.com/AntonGlyzin/ai-engineering#-быстрый-старт)
 
+### manager_services — веб-консоль управления сервисами с RAG и AI-агентом
+
+Локальный «менеджер сервисов»: единая веб-консоль на FastAPI для наблюдения за сервисами, сбора их логов и разбора инцидентов с помощью RAG и LLM-агента.
+
+- три режима сервисов: `managed` (процесс запускает консоль), `external` (health-check по URL) и `push` (heartbeat и логи от сервиса через `manager_client.py`);
+- сбор логов без правки кода: `sitecustomize.py` через `PYTHONPATH` превращает plain-text stdout/stderr в JSONL;
+- RAG-конвейер: чанкинг → эмбеддинги e5 → гибридный поиск (BM25 + вектор, RRF) → cross-encoder-реранкинг → оценка на golden set; модели работают локально на CPU;
+- AI Worker: очередь инцидентов в SQLite с claim/lease/fencing, агентный цикл с инструментами (логи, RAG, статус, перезапуск); LLM — OpenCode Go, DeepSeek API или локальный `llama-server`;
+- веб-консоль: дашборд процессов и логов, CRUD сервисов, плагины, фоновые задачи, настройки, SQLAdmin, `/health`, `/ready`, `/metrics`, `/stats`;
+- наблюдаемость и эксплуатация: Sentry, Prometheus, Telegram-уведомления, авто-инциденты, аудит действий, защита Host/Origin/токеном, Docker и сборка Windows exe (PyInstaller).
+
+**Стек:** `Python`, `FastAPI`, `SQLAlchemy 2.0`, `SQLite`, `Alembic`, `Jinja2`, `sentence-transformers`, `FAISS`, `BM25`, `Docker`.
+
+[Репозиторий](https://github.com/AntonGlyzin/manager_services) · [Документация](https://github.com/AntonGlyzin/manager_services/tree/main/docs)
+
 ---
 
 ## Другие проекты
