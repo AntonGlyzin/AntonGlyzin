@@ -62,20 +62,6 @@
 
 [Документация](https://antonglyzin.github.io/neuro_evolution/) · [Репозиторий](https://github.com/AntonGlyzin/neuro_evolution) · [Релизы](https://github.com/AntonGlyzin/neuro_evolution/releases)
 
-### AI Engineering — практический курс по локальным LLM
-
-Курс и набор запускаемых примеров: от локального инференса LLM до агентного RAG-сервиса. Модель работает на видеокарте через llama.cpp/Vulkan, без облака и API-ключей.
-
-- урок 00 по подготовке окружения: установка, запуск `llama-server`, `check_env.py`;
-- базовый и продвинутый RAG: чанкинг, эмбеддинги, FAISS, гибридный поиск BM25 + вектор, реранкинг и оценка качества;
-- управление параметрами LLM и логированием; агенты с function calling и ReAct-циклом;
-- деплой на FastAPI и в Docker с метриками; оптимизация: квантование, LoRA/QLoRA, A/B-сравнение;
-- финальный проект: агентный RAG-сервис с ответами по документам.
-
-**Стек:** `Python 3.10+`, `llama.cpp (Vulkan)`, `Qwen2.5-3B`, `LangChain`, `FAISS`, `BM25`, `sentence-transformers`, `FastAPI`, `Docker`.
-
-[Репозиторий](https://github.com/AntonGlyzin/ai-engineering) · [Программа и быстрый старт](https://github.com/AntonGlyzin/ai-engineering#-быстрый-старт)
-
 ### manager_services — веб-консоль управления сервисами с RAG и AI-агентом
 
 Локальный «менеджер сервисов»: единая веб-консоль на FastAPI для наблюдения за сервисами, сбора их логов и разбора инцидентов с помощью RAG и LLM-агента.
@@ -90,6 +76,20 @@
 **Стек:** `Python`, `FastAPI`, `SQLAlchemy 2.0`, `SQLite`, `Alembic`, `Jinja2`, `sentence-transformers`, `FAISS`, `BM25`, `Docker`.
 
 [Репозиторий](https://github.com/AntonGlyzin/manager_services) · [Документация](https://github.com/AntonGlyzin/manager_services/tree/main/docs)
+
+### AI Engineering — практический курс по локальным LLM
+
+Курс и набор запускаемых примеров: от локального инференса LLM до агентного RAG-сервиса. Модель работает на видеокарте через llama.cpp/Vulkan, без облака и API-ключей.
+
+- урок 00 по подготовке окружения: установка, запуск `llama-server`, `check_env.py`;
+- базовый и продвинутый RAG: чанкинг, эмбеддинги, FAISS, гибридный поиск BM25 + вектор, реранкинг и оценка качества;
+- управление параметрами LLM и логированием; агенты с function calling и ReAct-циклом;
+- деплой на FastAPI и в Docker с метриками; оптимизация: квантование, LoRA/QLoRA, A/B-сравнение;
+- финальный проект: агентный RAG-сервис с ответами по документам.
+
+**Стек:** `Python 3.10+`, `llama.cpp (Vulkan)`, `Qwen2.5-3B`, `LangChain`, `FAISS`, `BM25`, `sentence-transformers`, `FastAPI`, `Docker`.
+
+[Репозиторий](https://github.com/AntonGlyzin/ai-engineering) · [Программа и быстрый старт](https://github.com/AntonGlyzin/ai-engineering#-быстрый-старт)
 
 ---
 
